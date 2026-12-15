@@ -1,14 +1,7 @@
 name: Ingestor Health Sentinel & Auto-Healer
 
 on:
-  schedule:
-    # Run every 2 hours
-    - cron: '0 */2 * * *'
-    # Extra runs on Sunday (Race Day) at 14:00, 16:00, 18:00, 20:00 UTC
-    - cron: '0 14 * * 0'
-    - cron: '0 16 * * 0'
-    - cron: '0 18 * * 0'
-    - cron: '0 20 * * 0'
+  # Disabled scheduled Fly.io ingestor health/restart cron on 2026-12-15 (cloud ramp-down)
   workflow_dispatch: # Manual trigger from GitHub UI
 
 jobs:

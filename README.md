@@ -1,5 +1,8 @@
 # SilverWall 🏎️
 
+> [!WARNING]
+> **Cloud Ingestor Ramped Down (2026-12-15):** The Fly.io `silverwall-ingestor` worker has been scaled to `0` machines to stop ongoing cloud billing. Run the ingestor locally when needed. See [md/fly-ramp-down-2026-12-15.md](md/fly-ramp-down-2026-12-15.md) for details.
+
 > [!NOTE]
 > **ARCHITECTURE**: SilverWall runs on a **Full TypeScript + SpacetimeDB** architecture. The real-time telemetry engine, season races, circuit geometry, and championship standings are powered by **SpacetimeDB Cloud** with continuous live polling by our dedicated Fly.io ingestor worker in Singapore (`sin`).
 
